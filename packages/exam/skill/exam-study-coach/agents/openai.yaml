@@ -1,0 +1,4 @@
+interface:
+  display_name: "通用备考教练"
+  short_description: "按考试范围、题型和可用时间安排学习、练题、模拟与独立复测。"
+  default_prompt: "用 $exam-study-coach 帮我准备一门考试，从我的范围、题型和可用时间出发。"

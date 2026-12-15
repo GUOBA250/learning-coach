@@ -1,0 +1,18 @@
+{
+  "course": {
+    "name": "English",
+    "strategy": "exam",
+    "goal": "理解阅读题并引用原文依据",
+    "minutes": 25,
+    "gap": null,
+    "deadline": null
+  },
+  "route": "English",
+  "source": "reader/index.md",
+  "local_only": true,
+  "overrides": {
+    "lesson": "先核对短文与题号，让学生独立选一项并给出依据。遇到长句再拆句，最后回原题。",
+    "review": "换短文独立定位同类依据",
+    "dimensions": ["定位", "推理", "表达"]
+  }
+}

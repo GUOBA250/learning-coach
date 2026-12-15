@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.db*
+*.sqlite*
+.DS_Store
+node_modules/
+dist/
+*.app/
+.private/
+.learning-coach-bridge/
+.env*
+.ruff_cache/
